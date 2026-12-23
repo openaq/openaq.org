@@ -4,15 +4,32 @@ title: "Technical Project Manager"
 
 ## About Us
 
-Clean Air Compass is a collaborative, community-informed initiative to develop a customizable open-source data management system for air quality measurement data. The initiative is led by NRDC, OpenAQ and Spheros Environmental. This position will be hosted by OpenAQ.
+[Clean Air Compass](https://cleanaircompass.org) is a collaborative, community-informed initiative to develop an
+open-source data management system for air quality measurement data. The initiative is led by NRDC, OpenAQ and
+Spheros Environmental. This position will be hosted by OpenAQ.
 
 ## Role
 
-The Technical Project Manager will support OpenAQ in leading the development of the COMPASS DMS, a customizable, open-source data management system for air quality measurement data. The DMS is being built to meet the needs of a wide range of organizations that monitor air quality and is guided by a community of practice of partner organizations across Latin America, Asia and beyond. Following the public launch of the prototype in November 2026, the project will pilot the DMS with an initial group of adopting organizations in 2027, release a stable beta by mid-2027, and build a community where users can learn from and support one another.
+The Technical Project Manager will support OpenAQ in leading the development of the [COMPASS DMS](https://github.com/clean-air-compass/dms),
+a customizable, open-source data management system for air quality measurement data.
+The DMS is being built to meet the needs of a wide range of organizations that monitor
+air quality and is guided by a community of practice of partner organizations across
+Latin America, Asia and beyond. Following the public launch of the prototype in November
+2026, the project will pilot the DMS with an initial group of adopting organizations in
+2027, release a stable beta by mid-2027, and build a community where users can learn from
+and support one another.
 
-The Technical Project Manager will be a hands-on, community-minded leader, working with partners and users at the intersection of software development, open-source community building and environmental data. This role sits at the center of the project, translating needs from both technical and non-technical users into clear product priorities; weighing and prioritizing sometimes competing needs of partners across different regions, cultures and sectors; and turning stakeholder feedback into a roadmap. Alongside leading the project, the Technical Project Manager will contribute code, review pull requests and help maintain the codebase.
+The Technical Project Manager will be a hands-on, community-minded leader, working with
+partners and users at the intersection of software development, open-source community
+building and environmental data. This role sits at the center of the project, translating
+needs from both technical and non-technical users into clear product priorities; weighing
+and prioritizing sometimes competing needs of partners across different regions, cultures and
+sectors; and turning stakeholder feedback into a roadmap. Alongside leading the project, the
+Technical Project Manager will contribute code, review pull requests and help maintain the codebase.
 
-This exempt, full-time, at-will, remote position reports to the OpenAQ Director of Technology. This position is currently grant-funded for at least one year, and the project has a strong sustainability plan that is expected to keep the project running far into the future. 
+This exempt, full-time, at-will, remote position reports to the OpenAQ Director of Technology.
+This position is currently grant-funded for at least one year, and the project has a strong
+sustainability plan that is expected to keep the project running far into the future. 
 
 ## Primary Duties
 
