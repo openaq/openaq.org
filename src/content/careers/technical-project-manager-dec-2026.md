@@ -1,5 +1,5 @@
 ---
-title:"Technical Project Manager"
+title: "Technical Project Manager"
 ---
 
 ## About Us
